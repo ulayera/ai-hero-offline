@@ -1,0 +1,1066 @@
+[
+  {
+    "title": "2025: The Year Building With GenAI's Gets Boring",
+    "kind": "post",
+    "url": "https://www.aihero.dev/2025-the-year-building-with-gen-ais-gets-boring~d53hd",
+    "path": "2025-the-year-building-with-gen-ais-gets-boring~d53hd.md",
+    "section": null
+  },
+  {
+    "title": "5 Agent Skills I Use Every Day",
+    "kind": "post",
+    "url": "https://www.aihero.dev/5-agent-skills-i-use-every-day",
+    "path": "5-agent-skills-i-use-every-day.md",
+    "section": null
+  },
+  {
+    "title": "A Complete Guide To AGENTS.md",
+    "kind": "post",
+    "url": "https://www.aihero.dev/a-complete-guide-to-agents-md",
+    "path": "a-complete-guide-to-agents-md.md",
+    "section": null
+  },
+  {
+    "title": "Build Your First Agent With Vercel's AI SDK",
+    "kind": "post",
+    "url": "https://www.aihero.dev/agents-with-vercel-ai-sdk",
+    "path": "agents-with-vercel-ai-sdk.md",
+    "section": null
+  },
+  {
+    "title": "AFK",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/afk",
+    "path": "ai-coding-dictionary/afk.md",
+    "section": "Patterns of Work"
+  },
+  {
+    "title": "Agent mode",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/agent-mode",
+    "path": "ai-coding-dictionary/agent-mode.md",
+    "section": "Tools & Environment"
+  },
+  {
+    "title": "Agent",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/agent",
+    "path": "ai-coding-dictionary/agent.md",
+    "section": "Sessions, Context Windows & Turns"
+  },
+  {
+    "title": "AGENTS.md",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/agents-md",
+    "path": "ai-coding-dictionary/agents-md.md",
+    "section": "Memory and Steering"
+  },
+  {
+    "title": "Attention budget",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/attention-budget",
+    "path": "ai-coding-dictionary/attention-budget.md",
+    "section": "Failure Modes"
+  },
+  {
+    "title": "Attention degradation",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/attention-degradation",
+    "path": "ai-coding-dictionary/attention-degradation.md",
+    "section": "Failure Modes"
+  },
+  {
+    "title": "Attention relationship",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/attention-relationship",
+    "path": "ai-coding-dictionary/attention-relationship.md",
+    "section": "Failure Modes"
+  },
+  {
+    "title": "Autocompact",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/autocompact",
+    "path": "ai-coding-dictionary/autocompact.md",
+    "section": "Handoffs"
+  },
+  {
+    "title": "Automated check",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/automated-check",
+    "path": "ai-coding-dictionary/automated-check.md",
+    "section": "Patterns of Work"
+  },
+  {
+    "title": "Automated review",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/automated-review",
+    "path": "ai-coding-dictionary/automated-review.md",
+    "section": "Patterns of Work"
+  },
+  {
+    "title": "Cache tokens",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/cache-tokens",
+    "path": "ai-coding-dictionary/cache-tokens.md",
+    "section": "The Model"
+  },
+  {
+    "title": "Clearing",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/clearing",
+    "path": "ai-coding-dictionary/clearing.md",
+    "section": "Handoffs"
+  },
+  {
+    "title": "Compaction",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/compaction",
+    "path": "ai-coding-dictionary/compaction.md",
+    "section": "Handoffs"
+  },
+  {
+    "title": "Context pointer",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/context-pointer",
+    "path": "ai-coding-dictionary/context-pointer.md",
+    "section": "Memory and Steering"
+  },
+  {
+    "title": "Context window",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/context-window",
+    "path": "ai-coding-dictionary/context-window.md",
+    "section": "Sessions, Context Windows & Turns"
+  },
+  {
+    "title": "Context",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/context",
+    "path": "ai-coding-dictionary/context.md",
+    "section": "Sessions, Context Windows & Turns"
+  },
+  {
+    "title": "Contextual knowledge",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/contextual-knowledge",
+    "path": "ai-coding-dictionary/contextual-knowledge.md",
+    "section": "Failure Modes"
+  },
+  {
+    "title": "Design concept",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/design-concept",
+    "path": "ai-coding-dictionary/design-concept.md",
+    "section": "Patterns of Work"
+  },
+  {
+    "title": "Environment",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/environment",
+    "path": "ai-coding-dictionary/environment.md",
+    "section": "Tools & Environment"
+  },
+  {
+    "title": "Filesystem",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/filesystem",
+    "path": "ai-coding-dictionary/filesystem.md",
+    "section": "Tools & Environment"
+  },
+  {
+    "title": "Grilling",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/grilling",
+    "path": "ai-coding-dictionary/grilling.md",
+    "section": "Patterns of Work"
+  },
+  {
+    "title": "Hallucination",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/hallucination",
+    "path": "ai-coding-dictionary/hallucination.md",
+    "section": "Failure Modes"
+  },
+  {
+    "title": "Handoff artifact",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/handoff-artifact",
+    "path": "ai-coding-dictionary/handoff-artifact.md",
+    "section": "Handoffs"
+  },
+  {
+    "title": "Handoff",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/handoff",
+    "path": "ai-coding-dictionary/handoff.md",
+    "section": "Handoffs"
+  },
+  {
+    "title": "Harness",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/harness",
+    "path": "ai-coding-dictionary/harness.md",
+    "section": "The Model"
+  },
+  {
+    "title": "Human-in-the-loop",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/human-in-the-loop",
+    "path": "ai-coding-dictionary/human-in-the-loop.md",
+    "section": "Patterns of Work"
+  },
+  {
+    "title": "Human review",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/human-review",
+    "path": "ai-coding-dictionary/human-review.md",
+    "section": "Patterns of Work"
+  },
+  {
+    "title": "Inference",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/inference",
+    "path": "ai-coding-dictionary/inference.md",
+    "section": "The Model"
+  },
+  {
+    "title": "Input tokens",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/input-tokens",
+    "path": "ai-coding-dictionary/input-tokens.md",
+    "section": "The Model"
+  },
+  {
+    "title": "Knowledge cutoff",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/knowledge-cutoff",
+    "path": "ai-coding-dictionary/knowledge-cutoff.md",
+    "section": "Failure Modes"
+  },
+  {
+    "title": "MCP",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/mcp",
+    "path": "ai-coding-dictionary/mcp.md",
+    "section": "Tools & Environment"
+  },
+  {
+    "title": "Memory system",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/memory-system",
+    "path": "ai-coding-dictionary/memory-system.md",
+    "section": "Memory and Steering"
+  },
+  {
+    "title": "Model provider request",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/model-provider-request",
+    "path": "ai-coding-dictionary/model-provider-request.md",
+    "section": "The Model"
+  },
+  {
+    "title": "Model provider",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/model-provider",
+    "path": "ai-coding-dictionary/model-provider.md",
+    "section": "The Model"
+  },
+  {
+    "title": "Model",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/model",
+    "path": "ai-coding-dictionary/model.md",
+    "section": "The Model"
+  },
+  {
+    "title": "Next-token prediction",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/next-token-prediction",
+    "path": "ai-coding-dictionary/next-token-prediction.md",
+    "section": "The Model"
+  },
+  {
+    "title": "Non-determinism",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/non-determinism",
+    "path": "ai-coding-dictionary/non-determinism.md",
+    "section": "The Model"
+  },
+  {
+    "title": "Output tokens",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/output-tokens",
+    "path": "ai-coding-dictionary/output-tokens.md",
+    "section": "The Model"
+  },
+  {
+    "title": "Parameters",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/parameters",
+    "path": "ai-coding-dictionary/parameters.md",
+    "section": "The Model"
+  },
+  {
+    "title": "Parametric knowledge",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/parametric-knowledge",
+    "path": "ai-coding-dictionary/parametric-knowledge.md",
+    "section": "Failure Modes"
+  },
+  {
+    "title": "Permission mode",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/permission-mode",
+    "path": "ai-coding-dictionary/permission-mode.md",
+    "section": "Tools & Environment"
+  },
+  {
+    "title": "Permission request",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/permission-request",
+    "path": "ai-coding-dictionary/permission-request.md",
+    "section": "Tools & Environment"
+  },
+  {
+    "title": "Prefix cache",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/prefix-cache",
+    "path": "ai-coding-dictionary/prefix-cache.md",
+    "section": "The Model"
+  },
+  {
+    "title": "Progressive disclosure",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/progressive-disclosure",
+    "path": "ai-coding-dictionary/progressive-disclosure.md",
+    "section": "Memory and Steering"
+  },
+  {
+    "title": "Sandbox",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/sandbox",
+    "path": "ai-coding-dictionary/sandbox.md",
+    "section": "Tools & Environment"
+  },
+  {
+    "title": "Session",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/session",
+    "path": "ai-coding-dictionary/session.md",
+    "section": "Sessions, Context Windows & Turns"
+  },
+  {
+    "title": "Skill",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/skill",
+    "path": "ai-coding-dictionary/skill.md",
+    "section": "Memory and Steering"
+  },
+  {
+    "title": "Smart zone",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/smart-zone",
+    "path": "ai-coding-dictionary/smart-zone.md",
+    "section": "Failure Modes"
+  },
+  {
+    "title": "Spec",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/spec",
+    "path": "ai-coding-dictionary/spec.md",
+    "section": "Handoffs"
+  },
+  {
+    "title": "Stateful",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/stateful",
+    "path": "ai-coding-dictionary/stateful.md",
+    "section": "Sessions, Context Windows & Turns"
+  },
+  {
+    "title": "Stateless",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/stateless",
+    "path": "ai-coding-dictionary/stateless.md",
+    "section": "Sessions, Context Windows & Turns"
+  },
+  {
+    "title": "Subagent",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/subagent",
+    "path": "ai-coding-dictionary/subagent.md",
+    "section": "Memory and Steering"
+  },
+  {
+    "title": "Sycophancy",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/sycophancy",
+    "path": "ai-coding-dictionary/sycophancy.md",
+    "section": "Failure Modes"
+  },
+  {
+    "title": "System prompt",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/system-prompt",
+    "path": "ai-coding-dictionary/system-prompt.md",
+    "section": "Sessions, Context Windows & Turns"
+  },
+  {
+    "title": "Ticket",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/ticket",
+    "path": "ai-coding-dictionary/ticket.md",
+    "section": "Handoffs"
+  },
+  {
+    "title": "Token",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/token",
+    "path": "ai-coding-dictionary/token.md",
+    "section": "The Model"
+  },
+  {
+    "title": "Tool call",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/tool-call",
+    "path": "ai-coding-dictionary/tool-call.md",
+    "section": "Tools & Environment"
+  },
+  {
+    "title": "Tool result",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/tool-result",
+    "path": "ai-coding-dictionary/tool-result.md",
+    "section": "Tools & Environment"
+  },
+  {
+    "title": "Tool",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/tool",
+    "path": "ai-coding-dictionary/tool.md",
+    "section": "Tools & Environment"
+  },
+  {
+    "title": "Training",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/training",
+    "path": "ai-coding-dictionary/training.md",
+    "section": "The Model"
+  },
+  {
+    "title": "Turn",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/turn",
+    "path": "ai-coding-dictionary/turn.md",
+    "section": "Sessions, Context Windows & Turns"
+  },
+  {
+    "title": "Vibe coding",
+    "kind": "dictionary-entry",
+    "url": "https://www.aihero.dev/ai-coding-dictionary/vibe-coding",
+    "path": "ai-coding-dictionary/vibe-coding.md",
+    "section": "Patterns of Work"
+  },
+  {
+    "title": "The AI Engineer Roadmap",
+    "kind": "list",
+    "url": "https://www.aihero.dev/ai-engineer-roadmap",
+    "path": "ai-engineer-roadmap.md",
+    "section": null
+  },
+  {
+    "title": "Anthropic's new Model Context Protocol In 2 Minutes",
+    "kind": "post",
+    "url": "https://www.aihero.dev/anthropics-new-model-context-protocol-in-2-minutes~hc0tx",
+    "path": "anthropics-new-model-context-protocol-in-2-minutes~hc0tx.md",
+    "section": null
+  },
+  {
+    "title": "Anthropic thinks you should build agents like this",
+    "kind": "post",
+    "url": "https://www.aihero.dev/building-effective-agents",
+    "path": "building-effective-agents.md",
+    "section": null
+  },
+  {
+    "title": "triage: Turn Backlog Mess Into Agent-Ready Work",
+    "kind": "post",
+    "url": "https://www.aihero.dev/burn-through-your-backlog-with-my-triage-skill",
+    "path": "burn-through-your-backlog-with-my-triage-skill.md",
+    "section": null
+  },
+  {
+    "title": "Claude Code for Real Engineers",
+    "kind": "page",
+    "url": "https://www.aihero.dev/cohorts/claude-code-for-real-engineers-2026-04",
+    "path": "cohorts/claude-code-for-real-engineers-2026-04.md",
+    "section": null
+  },
+  {
+    "title": "Connect Claude Code To A GitHub MCP Server",
+    "kind": "post",
+    "url": "https://www.aihero.dev/connect-claude-code-to-github",
+    "path": "connect-claude-code-to-github.md",
+    "section": null
+  },
+  {
+    "title": "Create Embeddings With Vercel's AI SDK",
+    "kind": "post",
+    "url": "https://www.aihero.dev/create-embeddings-with-vercel-ai-sdk",
+    "path": "create-embeddings-with-vercel-ai-sdk.md",
+    "section": null
+  },
+  {
+    "title": "Creating The Perfect Claude Code Status Line",
+    "kind": "post",
+    "url": "https://www.aihero.dev/creating-the-perfect-claude-code-status-line",
+    "path": "creating-the-perfect-claude-code-status-line.md",
+    "section": null
+  },
+  {
+    "title": "Build an Alt Text Generator With Vercel's AI SDK",
+    "kind": "post",
+    "url": "https://www.aihero.dev/describe-images-with-vercel-ai-sdk",
+    "path": "describe-images-with-vercel-ai-sdk.md",
+    "section": null
+  },
+  {
+    "title": "Essential AI Coding Feedback Loops For TypeScript Projects",
+    "kind": "post",
+    "url": "https://www.aihero.dev/essential-ai-coding-feedback-loops-for-type-script-projects",
+    "path": "essential-ai-coding-feedback-loops-for-type-script-projects.md",
+    "section": null
+  },
+  {
+    "title": "Evalite - an Early Preview",
+    "kind": "post",
+    "url": "https://www.aihero.dev/evalite-an-early-preview",
+    "path": "evalite-an-early-preview.md",
+    "section": null
+  },
+  {
+    "title": "Evalite v1 Preview: Fast Evals, Built-in Scorers",
+    "kind": "post",
+    "url": "https://www.aihero.dev/evalite-v1-preview",
+    "path": "evalite-v1-preview.md",
+    "section": null
+  },
+  {
+    "title": "Generate Arrays With Vercel's AI SDK",
+    "kind": "post",
+    "url": "https://www.aihero.dev/generate-arrays-with-vercel-ai-sdk",
+    "path": "generate-arrays-with-vercel-ai-sdk.md",
+    "section": null
+  },
+  {
+    "title": "Generate Enums With Vercel's AI SDK",
+    "kind": "post",
+    "url": "https://www.aihero.dev/generate-enums-with-vercel-ai-sdk",
+    "path": "generate-enums-with-vercel-ai-sdk.md",
+    "section": null
+  },
+  {
+    "title": "Generate Text With Vercel's AI SDK",
+    "kind": "post",
+    "url": "https://www.aihero.dev/generate-text-with-vercel-ai-sdk",
+    "path": "generate-text-with-vercel-ai-sdk.md",
+    "section": null
+  },
+  {
+    "title": "Getting Started With Ralph",
+    "kind": "post",
+    "url": "https://www.aihero.dev/getting-started-with-ralph",
+    "path": "getting-started-with-ralph.md",
+    "section": null
+  },
+  {
+    "title": "Google's Introduction To Agents Is GREAT",
+    "kind": "post",
+    "url": "https://www.aihero.dev/google-agents-whitepaper-review",
+    "path": "google-agents-whitepaper-review.md",
+    "section": null
+  },
+  {
+    "title": "grill-with-docs: Align Before You Build",
+    "kind": "post",
+    "url": "https://www.aihero.dev/grill-with-docs",
+    "path": "grill-with-docs.md",
+    "section": null
+  },
+  {
+    "title": "Here's How To Stream Claude Code With AFK Ralph",
+    "kind": "post",
+    "url": "https://www.aihero.dev/heres-how-to-stream-claude-code-with-afk-ralph",
+    "path": "heres-how-to-stream-claude-code-with-afk-ralph.md",
+    "section": null
+  },
+  {
+    "title": "Become a Real AI Hero",
+    "kind": "home",
+    "url": "https://www.aihero.dev",
+    "path": "home.md",
+    "section": null
+  },
+  {
+    "title": "How Does The Model Context Protocol Work?",
+    "kind": "post",
+    "url": "https://www.aihero.dev/how-does-the-model-context-protocol-work",
+    "path": "how-does-the-model-context-protocol-work.md",
+    "section": null
+  },
+  {
+    "title": "5 Questions To Ask Before Choosing An LLM",
+    "kind": "post",
+    "url": "https://www.aihero.dev/how-to-choose-an-llm",
+    "path": "how-to-choose-an-llm.md",
+    "section": null
+  },
+  {
+    "title": "17 Techniques For Improving Your LLM-Powered App",
+    "kind": "post",
+    "url": "https://www.aihero.dev/how-to-improve-your-llm-powered-app",
+    "path": "how-to-improve-your-llm-powered-app.md",
+    "section": null
+  },
+  {
+    "title": "How To Make Codebases AI Agents Love",
+    "kind": "post",
+    "url": "https://www.aihero.dev/how-to-make-codebases-ai-agents-love",
+    "path": "how-to-make-codebases-ai-agents-love.md",
+    "section": null
+  },
+  {
+    "title": "How To Use Claude Code Hooks To Enforce The Right CLI",
+    "kind": "post",
+    "url": "https://www.aihero.dev/how-to-use-claude-code-hooks-to-enforce-the-right-cli",
+    "path": "how-to-use-claude-code-hooks-to-enforce-the-right-cli.md",
+    "section": null
+  },
+  {
+    "title": "Implementing Anthropic's \"think\" Tool In TypeScript",
+    "kind": "post",
+    "url": "https://www.aihero.dev/implementing-anthropics-think-tool-in-typescript",
+    "path": "implementing-anthropics-think-tool-in-typescript.md",
+    "section": null
+  },
+  {
+    "title": "LLM Fundamentals",
+    "kind": "list",
+    "url": "https://www.aihero.dev/llm-fundamentals",
+    "path": "llm-fundamentals.md",
+    "section": null
+  },
+  {
+    "title": "Logging: A Huge MCP Footgun",
+    "kind": "post",
+    "url": "https://www.aihero.dev/logging-a-huge-mcp-footgun",
+    "path": "logging-a-huge-mcp-footgun.md",
+    "section": null
+  },
+  {
+    "title": "Serving MCP Servers Over stdout",
+    "kind": "post",
+    "url": "https://www.aihero.dev/mcp-server-from-a-single-typescript-file",
+    "path": "mcp-server-from-a-single-typescript-file.md",
+    "section": null
+  },
+  {
+    "title": "Messages, System Prompts and Reasoning Tokens",
+    "kind": "post",
+    "url": "https://www.aihero.dev/messages-system-prompts-and-reasoning-tokens",
+    "path": "messages-system-prompts-and-reasoning-tokens.md",
+    "section": null
+  },
+  {
+    "title": "Model Context Protocol Tutorial",
+    "kind": "list",
+    "url": "https://www.aihero.dev/model-context-protocol-tutorial",
+    "path": "model-context-protocol-tutorial.md",
+    "section": null
+  },
+  {
+    "title": "My 7 Phases Of AI Development",
+    "kind": "post",
+    "url": "https://www.aihero.dev/my-7-phases-of-ai-development",
+    "path": "my-7-phases-of-ai-development.md",
+    "section": null
+  },
+  {
+    "title": "My AGENTS.md file for building plans you actually read",
+    "kind": "post",
+    "url": "https://www.aihero.dev/my-agents-md-file-for-building-plans-you-actually-read",
+    "path": "my-agents-md-file-for-building-plans-you-actually-read.md",
+    "section": null
+  },
+  {
+    "title": "My Claude Code Cohort - A Teaser",
+    "kind": "post",
+    "url": "https://www.aihero.dev/my-claude-code-cohort-a-teaser",
+    "path": "my-claude-code-cohort-a-teaser.md",
+    "section": null
+  },
+  {
+    "title": "My 'Grill Me' Skill Went Viral",
+    "kind": "post",
+    "url": "https://www.aihero.dev/my-grill-me-skill-has-gone-viral",
+    "path": "my-grill-me-skill-has-gone-viral.md",
+    "section": null
+  },
+  {
+    "title": "Never Run Claude /init",
+    "kind": "post",
+    "url": "https://www.aihero.dev/never-run-claude-init",
+    "path": "never-run-claude-init.md",
+    "section": null
+  },
+  {
+    "title": "Personal software is INSANE in the age of AI",
+    "kind": "post",
+    "url": "https://www.aihero.dev/personal-software-is-insane-in-the-age-of-ai-u2hx2",
+    "path": "personal-software-is-insane-in-the-age-of-ai-u2hx2.md",
+    "section": null
+  },
+  {
+    "title": "An Introduction To Plan Mode",
+    "kind": "post",
+    "url": "https://www.aihero.dev/plan-mode-introduction",
+    "path": "plan-mode-introduction.md",
+    "section": null
+  },
+  {
+    "title": "Publish Your MCP Server To NPM",
+    "kind": "post",
+    "url": "https://www.aihero.dev/publish-your-mcp-server-to-npm",
+    "path": "publish-your-mcp-server-to-npm.md",
+    "section": null
+  },
+  {
+    "title": "Real-world feature build with Claude Code: every step explained",
+    "kind": "post",
+    "url": "https://www.aihero.dev/real-world-feature-build-with-claude-code",
+    "path": "real-world-feature-build-with-claude-code.md",
+    "section": null
+  },
+  {
+    "title": "Securing your AI App with Guardrails",
+    "kind": "post",
+    "url": "https://www.aihero.dev/securing-your-ai-app-with-guardrails",
+    "path": "securing-your-ai-app-with-guardrails.md",
+    "section": null
+  },
+  {
+    "title": "Serving MCP Servers Over HTTP",
+    "kind": "page",
+    "url": "https://www.aihero.dev/serving-mcp-servers-over-http",
+    "path": "serving-mcp-servers-over-http.md",
+    "section": null
+  },
+  {
+    "title": "My Skill Makes Claude Code GREAT At TDD",
+    "kind": "post",
+    "url": "https://www.aihero.dev/skill-test-driven-development-claude-code",
+    "path": "skill-test-driven-development-claude-code.md",
+    "section": null
+  },
+  {
+    "title": "Skills Changelog: Ubiquitous Language -> /grill-with-docs",
+    "kind": "post",
+    "url": "https://www.aihero.dev/skills-changelog-ubiquitous-language-grill-with-docs",
+    "path": "skills-changelog-ubiquitous-language-grill-with-docs.md",
+    "section": null
+  },
+  {
+    "title": "grill-me: Stress-Test a Plan Before You Build",
+    "kind": "page",
+    "url": "https://www.aihero.dev/skills-grill-me",
+    "path": "skills-grill-me.md",
+    "section": null
+  },
+  {
+    "title": "handoff: Move Context Between Agent Sessions",
+    "kind": "post",
+    "url": "https://www.aihero.dev/skills-handoff",
+    "path": "skills-handoff.md",
+    "section": null
+  },
+  {
+    "title": "improve-codebase-architecture: Find Deepening Opportunities",
+    "kind": "post",
+    "url": "https://www.aihero.dev/skills-improve-codebase-architecture",
+    "path": "skills-improve-codebase-architecture.md",
+    "section": null
+  },
+  {
+    "title": "prototype: Answer Questions With Throwaway Code",
+    "kind": "post",
+    "url": "https://www.aihero.dev/skills-prototype",
+    "path": "skills-prototype.md",
+    "section": null
+  },
+  {
+    "title": "review: Check a Diff Against Standards and Spec",
+    "kind": "page",
+    "url": "https://www.aihero.dev/skills-review",
+    "path": "skills-review.md",
+    "section": null
+  },
+  {
+    "title": "tdd: Red, Green, Refactor for Agentic Coding",
+    "kind": "post",
+    "url": "https://www.aihero.dev/skills-tdd",
+    "path": "skills-tdd.md",
+    "section": null
+  },
+  {
+    "title": "to-issues: Break a PRD Into Vertical-Slice GitHub Issues",
+    "kind": "post",
+    "url": "https://www.aihero.dev/skills-to-issues",
+    "path": "skills-to-issues.md",
+    "section": null
+  },
+  {
+    "title": "to-prd: Turn Resolved Context Into a PRD",
+    "kind": "post",
+    "url": "https://www.aihero.dev/skills-to-prd",
+    "path": "skills-to-prd.md",
+    "section": null
+  },
+  {
+    "title": "AI Skills for Real Engineers",
+    "kind": "skills",
+    "url": "https://www.aihero.dev/skills",
+    "path": "skills.md",
+    "section": null
+  },
+  {
+    "title": "STORM: Generate High-Quality Articles Based On Real Research",
+    "kind": "post",
+    "url": "https://www.aihero.dev/storm-generate-high-quality-articles-based-on-real-research",
+    "path": "storm-generate-high-quality-articles-based-on-real-research.md",
+    "section": null
+  },
+  {
+    "title": "Streaming In 'Next Question Suggestions' With Vercel's AI SDK",
+    "kind": "post",
+    "url": "https://www.aihero.dev/streaming-in-next-question-suggestions-with-the-ai-sdk",
+    "path": "streaming-in-next-question-suggestions-with-the-ai-sdk.md",
+    "section": null
+  },
+  {
+    "title": "Streaming Objects With Vercel's AI SDK",
+    "kind": "post",
+    "url": "https://www.aihero.dev/streaming-objects-with-vercel-ai-sdk",
+    "path": "streaming-objects-with-vercel-ai-sdk.md",
+    "section": null
+  },
+  {
+    "title": "Streaming Text With Vercel's AI SDK",
+    "kind": "post",
+    "url": "https://www.aihero.dev/streaming-text-with-vercel-ai-sdk",
+    "path": "streaming-text-with-vercel-ai-sdk.md",
+    "section": null
+  },
+  {
+    "title": "Extract Structured Data From PDF's With Vercel's AI SDK",
+    "kind": "post",
+    "url": "https://www.aihero.dev/structured-data-from-pdfs-with-vercel-ai-sdk",
+    "path": "structured-data-from-pdfs-with-vercel-ai-sdk.md",
+    "section": null
+  },
+  {
+    "title": "Structured Outputs with Vercel's AI SDK",
+    "kind": "post",
+    "url": "https://www.aihero.dev/structured-outputs-with-vercel-ai-sdk",
+    "path": "structured-outputs-with-vercel-ai-sdk.md",
+    "section": null
+  },
+  {
+    "title": "Hot-Swap AI Models With Vercel's AI SDK",
+    "kind": "post",
+    "url": "https://www.aihero.dev/swap-ai-models-with-vercel-ai-sdk",
+    "path": "swap-ai-models-with-vercel-ai-sdk.md",
+    "section": null
+  },
+  {
+    "title": "Adding System Prompts With Vercel's AI SDK",
+    "kind": "post",
+    "url": "https://www.aihero.dev/system-prompts-with-vercel-ai-sdk",
+    "path": "system-prompts-with-vercel-ai-sdk.md",
+    "section": null
+  },
+  {
+    "title": "The AI Engineer Mindset",
+    "kind": "post",
+    "url": "https://www.aihero.dev/the-ai-engineer-mindset",
+    "path": "the-ai-engineer-mindset.md",
+    "section": null
+  },
+  {
+    "title": "The Problem With MCP: Stateful Servers",
+    "kind": "post",
+    "url": "https://www.aihero.dev/the-problem-with-mcp-stateful-server",
+    "path": "the-problem-with-mcp-stateful-server.md",
+    "section": null
+  },
+  {
+    "title": "Here's 2024's best resource on prompt engineering",
+    "kind": "post",
+    "url": "https://www.aihero.dev/the-prompt-report",
+    "path": "the-prompt-report.md",
+    "section": null
+  },
+  {
+    "title": "This Hook Stops Claude Code Running Dangerous Git Commands",
+    "kind": "post",
+    "url": "https://www.aihero.dev/this-hook-stops-claude-code-running-dangerous-git-commands",
+    "path": "this-hook-stops-claude-code-running-dangerous-git-commands.md",
+    "section": null
+  },
+  {
+    "title": "The Three Types Of Evals",
+    "kind": "post",
+    "url": "https://www.aihero.dev/three-types-of-evals",
+    "path": "three-types-of-evals.md",
+    "section": null
+  },
+  {
+    "title": "11 Tips For AI Coding With Ralph Wiggum",
+    "kind": "post",
+    "url": "https://www.aihero.dev/tips-for-ai-coding-with-ralph-wiggum",
+    "path": "tips-for-ai-coding-with-ralph-wiggum.md",
+    "section": null
+  },
+  {
+    "title": "Tool Calling With Vercel's AI SDK",
+    "kind": "post",
+    "url": "https://www.aihero.dev/tool-calls-with-vercel-ai-sdk",
+    "path": "tool-calls-with-vercel-ai-sdk.md",
+    "section": null
+  },
+  {
+    "title": "Tracer Bullets: Keeping AI Slop Under Control",
+    "kind": "post",
+    "url": "https://www.aihero.dev/tracer-bullets",
+    "path": "tracer-bullets.md",
+    "section": null
+  },
+  {
+    "title": "Use Local Models With Vercel's AI SDK",
+    "kind": "post",
+    "url": "https://www.aihero.dev/use-local-models-with-vercel-ai-sdk",
+    "path": "use-local-models-with-vercel-ai-sdk.md",
+    "section": null
+  },
+  {
+    "title": "Using MCP Prompts",
+    "kind": "post",
+    "url": "https://www.aihero.dev/using-mcp-prompts",
+    "path": "using-mcp-prompts.md",
+    "section": null
+  },
+  {
+    "title": "Working With Message Histories In Vercel's AI SDK",
+    "kind": "post",
+    "url": "https://www.aihero.dev/vercel-ai-sdk-messages-array",
+    "path": "vercel-ai-sdk-messages-array.md",
+    "section": null
+  },
+  {
+    "title": "Vercel AI SDK Tutorial",
+    "kind": "list",
+    "url": "https://www.aihero.dev/vercel-ai-sdk-tutorial",
+    "path": "vercel-ai-sdk-tutorial.md",
+    "section": null
+  },
+  {
+    "title": "Vercel's AI SDK Future-proofs Your AI Stack",
+    "kind": "post",
+    "url": "https://www.aihero.dev/vercel-ai-sdk",
+    "path": "vercel-ai-sdk.md",
+    "section": null
+  },
+  {
+    "title": "9 Ways AI Coding Has Rewired My Brain",
+    "kind": "post",
+    "url": "https://www.aihero.dev/ways-ai-coding-has-rewired-my-brain",
+    "path": "ways-ai-coding-has-rewired-my-brain.md",
+    "section": null
+  },
+  {
+    "title": "Your App Is Only As Good As Its Evals",
+    "kind": "post",
+    "url": "https://www.aihero.dev/what-are-evals",
+    "path": "what-are-evals.md",
+    "section": null
+  },
+  {
+    "title": "What Can You Use LLM's For?",
+    "kind": "post",
+    "url": "https://www.aihero.dev/what-are-llms-used-for",
+    "path": "what-are-llms-used-for.md",
+    "section": null
+  },
+  {
+    "title": "What Are Tokens?",
+    "kind": "post",
+    "url": "https://www.aihero.dev/what-are-tokens",
+    "path": "what-are-tokens.md",
+    "section": null
+  },
+  {
+    "title": "What Are Tools?",
+    "kind": "post",
+    "url": "https://www.aihero.dev/what-are-tools",
+    "path": "what-are-tools.md",
+    "section": null
+  },
+  {
+    "title": "What Is An Agent?",
+    "kind": "post",
+    "url": "https://www.aihero.dev/what-is-an-agent",
+    "path": "what-is-an-agent.md",
+    "section": null
+  },
+  {
+    "title": "What Is An AI Engineer?",
+    "kind": "post",
+    "url": "https://www.aihero.dev/what-is-an-ai-engineer",
+    "path": "what-is-an-ai-engineer.md",
+    "section": null
+  },
+  {
+    "title": "What Is An LLM?",
+    "kind": "post",
+    "url": "https://www.aihero.dev/what-is-an-llm",
+    "path": "what-is-an-llm.md",
+    "section": null
+  },
+  {
+    "title": "What Is Vercel's AI SDK?",
+    "kind": "post",
+    "url": "https://www.aihero.dev/what-is-the-ai-sdk",
+    "path": "what-is-the-ai-sdk.md",
+    "section": null
+  },
+  {
+    "title": "What Is The Context Window?",
+    "kind": "post",
+    "url": "https://www.aihero.dev/what-is-the-context-window",
+    "path": "what-is-the-context-window.md",
+    "section": null
+  },
+  {
+    "title": "Why the Anthropic Ralph plugin sucks (use a bash loop instead)",
+    "kind": "post",
+    "url": "https://www.aihero.dev/why-the-anthropic-ralph-plugin-sucks",
+    "path": "why-the-anthropic-ralph-plugin-sucks.md",
+    "section": null
+  },
+  {
+    "title": "AI SDK v6 Crash Course",
+    "kind": "workshop",
+    "url": "https://www.aihero.dev/workshops/ai-sdk-v6-crash-course",
+    "path": "workshops/ai-sdk-v6-crash-course/index.md",
+    "section": null
+  }
+]
