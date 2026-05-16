@@ -113,6 +113,24 @@
 ## Workshops
 
 - [AI SDK v6 Crash Course](workshops/ai-sdk-v6-crash-course/index.md): Here's how *you* become an AI developer — fast
+  - [What is the AI SDK?](workshops/ai-sdk-v6-crash-course/what-is-the-ai-sdk~9cogs.md)
+  - [How To Take This Course](workshops/ai-sdk-v6-crash-course/how-to-take-this-course-w1tuh.md)
+  - [V5 to V6 Breaking Changes](workshops/ai-sdk-v6-crash-course/v5-to-v6-breaking-changes-bzdsm.md)
+  - [Choosing Your Model](workshops/ai-sdk-v6-crash-course/choosing-your-model-al9fq.md)
+  - [Generating Text](workshops/ai-sdk-v6-crash-course/generating-text-f802g.md)
+  - [Streaming Text To The Terminal](workshops/ai-sdk-v6-crash-course/streaming-text-to-the-terminal~xt9y3.md)
+  - [UI Message Streams](workshops/ai-sdk-v6-crash-course/ui-message-streams~yhlcn.md)
+  - [Streaming To A UI](workshops/ai-sdk-v6-crash-course/streaming-to-a-ui~hd8bu.md)
+  - [System Prompts](workshops/ai-sdk-v6-crash-course/system-prompts-tc80c.md)
+  - [Passing Images and Files](workshops/ai-sdk-v6-crash-course/passing-images-and-files-fs8a4.md)
+  - [Generating Objects via Output](workshops/ai-sdk-v6-crash-course/generating-objects-via-output~dkm2k.md)
+  - [Streaming Objects via Output](workshops/ai-sdk-v6-crash-course/streaming-objects-via-output-kd29w.md)
+  - [Devtools Basics](workshops/ai-sdk-v6-crash-course/devtools-basics-xctv5.md)
+  - [Tokens](workshops/ai-sdk-v6-crash-course/tokens-rtlnh.md)
+  - [Tracking Token Usage](workshops/ai-sdk-v6-crash-course/tracking-token-usage~2u9a4.md)
+  - [Representing Data As Tokens](workshops/ai-sdk-v6-crash-course/representing-data-as-tokens~d4l18.md)
+  - [Context Window](workshops/ai-sdk-v6-crash-course/context-window-qeft2.md)
+  - [Prompt Caching](workshops/ai-sdk-v6-crash-course/prompt-caching-3kiw1.md)
 
 ## Cohorts
 
